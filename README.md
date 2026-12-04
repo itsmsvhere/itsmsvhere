@@ -31,6 +31,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 |  **[AuraSafe](https://github.com/itsmsvhere/AuraSafe)** | Local AI safety engine — real-time content moderation, multilingual NLP, analytics dashboard | Python · Flask · SQLite · Chrome Extension |
+|  **[B.H.A.I](https://github.com/itsmsvhere/B.H.A.I-Beats-to-Hollywood-AI)** | Beats to Hollywood AI — story-to-screenplay converter and Final Draft-style writer in 11 languages, local-first AI (Ollama, Gemini, Groq), exports PDF · DOCX · FDX · Fountain | Python · FastAPI · React · Ollama |
 |  **[Silent Verdict](https://github.com/itsmsvhere/SilentVerdict-2D-Noir-Investigation-Game-in-C-SFML)** | Fully playable 2D noir murder mystery — built in 24 hours | C++17 · SFML · OOP |
 |  **[EEG Signal Filtering](https://github.com/itsmsvhere/Biomedical-Signal-Filtering-in-EEG-Analysis)** | Biomedical desktop app — FFT pipeline, brain wave classification, PDF reports | Python · SciPy · NumPy · ReportLab |
 |  **[SmartTraffic](https://github.com/itsmsvhere/SmartTraffic-Flow-Predictor-)** | ML traffic prediction dashboard — Locally Weighted Regression | Python · NumPy · Matplotlib |
